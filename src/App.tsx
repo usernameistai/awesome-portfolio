@@ -106,25 +106,29 @@ const App = () => {
                 <MagicRings
                   color={theme[currentOutlook].ringColor1}
                   colorTwo={theme[currentOutlook].ringColor2}
+                  motion='pulse'
                   ringCount={12}
                   speed={1.5}
-                  attenuation={10}
                   lineThickness={2}
+                  glow={1}
+                  hoverScale={1.2}
+                  clickBurst
                   baseRadius={0.25}
                   radiusStep={0.1}
-                  scaleRate={0.1}
-                  opacity={1}
-                  blur={0.25}
-                  noiseAmount={0.1}
+                  expansion={0.1}
+                  taper={1.5}
                   rotation={0}
-                  ringGap={1.8}
-                  fadeIn={0.7}
-                  fadeOut={0.5}
+                  spin={0}
+                  tilt={0}
+                  dispersion={0}
+                  grain={0}
+                  opacity={1}
                   followMouse={true}
                   mouseInfluence={0.2}
-                  hoverScale={1.2}
+                  hoverIntensity={1}
                   parallax={0.05}
-                  clickBurst={false}
+                  intro
+                  theme="light"
                 />
               </div>
 
@@ -391,39 +395,31 @@ const App = () => {
                   animation-duration-[3s] transform-gpu backface-visibility-hidden'
                 >
                   <ShinyText 
-                    text="Thanks for the interest"
-                    speed={2}
-                    delay={0}
+                    text="Why haven't we hired him?"
                     color={theme[currentOutlook].shinyText}
                     shineColor="#ffffff"
-                    spread={120}
+                    speed={2}
+                    delay={0}
+                    shineWidth={40}
+                    softness={0.8}
+                    trigger="loop"
+                    // delay={0}
+                    angle={120}
+                    bands={1}
+                    glow={0}
                     direction="left"
+                    easing="smooth"
                     yoyo={false}
+                    followPointer={false}
+                    // spread={120}
+                    // direction="left"
+                    // yoyo={false}
                     pauseOnHover={false}
                     disabled={false}
                   />
                 </div>
               </Suspense>
             </section>
-
-            {/* <section id="logoLoop2" className="transform-gpu will-change-transform">
-              <div className="w-full h-20 md:h-55 relative mt-36 mb-8 flex items-center justify-center">
-                <Suspense 
-                  fallback={
-                    <div className="w-full h-full bg-slate-900/10 animate-pulse rounded-xl border border-slate-900/40" />
-                  }
-                >
-                  <LogoLoop
-                    logos={techLogos}
-                    speed={55}
-                    direction="left"
-                    logoHeight={100}
-                    gap={60}
-                    hoverSpeed={55}
-                  />
-                </Suspense>
-              </div>
-            </section> */}
           </main>
 
           <footer className="relative border-t border-slate-900 bg-slate-950/60 backdrop-blur-md w-full">

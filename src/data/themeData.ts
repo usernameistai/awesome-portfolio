@@ -44,7 +44,7 @@ export const theme = {
     },
     OTHER: {
       sparkColor: "#22D3EE",
-      bg: "bg-zinc-950/90 text-zinc-50",
+      bg: "bg-[#27272a] text-zinc-50",
       text: "text-white",
       textTwo: "text-slate-300",
       selection: "selection:bg-cyan-500 selection:text-white",

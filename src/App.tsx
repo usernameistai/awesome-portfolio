@@ -1,4 +1,4 @@
-import { useState, lazy, Suspense } from 'react';
+import { useState, lazy, Suspense, useEffect } from 'react';
 import ProfilePic from './assets/profilepic3.webp';
 import Projects from './components/Projects';
 import MagicRings from './components/MagicRings';
@@ -20,6 +20,18 @@ import DevIcon from './assets/dev.svg';
 const App = () => {
   const [activeSelection, setActiveSelection] = useState('hero');
   const [currentOutlook, setCurrentOutlook] = useState<Outlook>('TECH25');
+
+  useEffect(() => {
+    const themeColour = document.querySelector<HTMLMetaElement>('meta[name="theme-color"]');
+
+    if ( currentOutlook === 'TECH25' ) {
+      themeColour?.setAttribute("content", "#020617");
+    } else if ( currentOutlook === 'WINTERSUN' ) {
+      themeColour?.setAttribute("content", "#f8fafc");
+    } else {
+      themeColour?.setAttribute("content", "rgba(9, 9, 11, 0.9)");
+    }
+  }, [currentOutlook]);
  
   return (
     <>

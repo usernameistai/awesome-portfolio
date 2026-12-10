@@ -28,8 +28,8 @@ const App = () => {
       themeColour?.setAttribute("content", "#020617");
     } else if ( currentOutlook === 'WINTERSUN' ) {
       themeColour?.setAttribute("content", "#f8fafc");
-    } else {
-      themeColour?.setAttribute("content", "#09090b");
+    } else if ( currentOutlook === 'OTHER' ) {
+      themeColour?.setAttribute("content", "rgba(9, 9, 11, 0.9)");
     }
   }, [currentOutlook]);
  

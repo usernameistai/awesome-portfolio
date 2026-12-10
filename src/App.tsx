@@ -29,7 +29,7 @@ const App = () => {
     } else if ( currentOutlook === 'WINTERSUN' ) {
       themeColour?.setAttribute("content", "#f8fafc");
     } else {
-      themeColour?.setAttribute("content", "#09090be6");
+      themeColour?.setAttribute("content", "#09090bcc");
     }
   }, [currentOutlook]);
  

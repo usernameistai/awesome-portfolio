@@ -34,7 +34,7 @@ const App = () => {
   // }, [currentOutlook]);
 
   useEffect(() => {
-    const metaThemeColour = document.querySelector('meta[name="theme-color"]');
+    const metaThemeColour = document.querySelector<HTMLMetaElement>('meta[name="theme-color"]');
 
     if (!metaThemeColour) return;
 

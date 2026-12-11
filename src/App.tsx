@@ -21,17 +21,32 @@ const App = () => {
   const [activeSelection, setActiveSelection] = useState('hero');
   const [currentOutlook, setCurrentOutlook] = useState<Outlook>('TECH25');
 
-  useEffect(() => {
-    const themeColour = document.querySelector<HTMLMetaElement>('meta[name="theme-color"]');
+  // useEffect(() => {
+  //   const themeColour = document.querySelector<HTMLMetaElement>('meta[name="theme-color"]');
 
-    if ( currentOutlook === 'TECH25' ) {
-      themeColour?.setAttribute("content", "#020617");
-    } else if ( currentOutlook === 'WINTERSUN' ) {
-      themeColour?.setAttribute("content", "#f8fafc");
-    } else if ( currentOutlook === 'OTHER' ) {
-      themeColour?.setAttribute("content", "#27272a");
-    }
-  }, [currentOutlook]);
+  //   if ( currentOutlook === 'TECH25' ) {
+  //     themeColour?.setAttribute("content", "#020617");
+  //   } else if ( currentOutlook === 'WINTERSUN' ) {
+  //     themeColour?.setAttribute("content", "#f8fafc");
+  //   } else if ( currentOutlook === 'OTHER' ) {
+  //     themeColour?.setAttribute("content", "#27272a");
+  //   }
+  // }, [currentOutlook]);
+
+  useEffect(() => {
+    const metaThemeColour = document.querySelector('meta[name="theme-color"]');
+
+    if (!metaThemeColour) return;
+
+    const colours = {
+      TECH25: '#020617',
+      WINTERSUN: '#f8fafc',
+      OTHER: '#27272a'
+    };
+
+    metaThemeColour.setAttribute('content', colours[currentOutlook]);
+
+  }, [currentOutlook])
  
   return (
     <>
@@ -109,8 +124,8 @@ const App = () => {
               </div>
             </div>
           </nav>
-
-          <main className="flex flex-col flex-1 pb-4 mx-auto max-w-7xl space-y-10">
+          {/* Added w-full to find side scroll thing */}
+          <main className="flex flex-col flex-1 pb-4 mx-auto w-full max-w-7xl space-y-10">
 
             <section id="hero" className="relative w-full h-[60vh] min-h-[65vh] flex flex-col items-center justify-center text-center md:px-2.5 overflow-visible">
               <div className={`absolute inset-0 pointer-events-none overflow-visible opacity-75
@@ -255,7 +270,7 @@ const App = () => {
 
               {/* Project Card Grid */}
               {/* <div className="grid grid-cols-1 lg:grid-cols-3 gap-14"> */}
-              <div className="grid grid-cols-1 lg:grid-cols-2 gap-x-28 gap-y-28 max-w-7xl mx-auto">
+              <div className="grid grid-cols-1 lg:grid-cols-2 gap-x-28 gap-y-28 max-w-7xl px-5 mx-auto overflow-x-clip">
                 {myProjects.map((project, idx) => (
                   <>
                     <Suspense 

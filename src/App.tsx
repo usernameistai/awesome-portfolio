@@ -21,18 +21,6 @@ const App = () => {
   const [activeSelection, setActiveSelection] = useState('hero');
   const [currentOutlook, setCurrentOutlook] = useState<Outlook>('TECH25');
 
-  // useEffect(() => {
-  //   const themeColour = document.querySelector<HTMLMetaElement>('meta[name="theme-color"]');
-
-  //   if ( currentOutlook === 'TECH25' ) {
-  //     themeColour?.setAttribute("content", "#020617");
-  //   } else if ( currentOutlook === 'WINTERSUN' ) {
-  //     themeColour?.setAttribute("content", "#f8fafc");
-  //   } else if ( currentOutlook === 'OTHER' ) {
-  //     themeColour?.setAttribute("content", "#27272a");
-  //   }
-  // }, [currentOutlook]);
-
   useEffect(() => {
     const metaThemeColour = document.querySelector<HTMLMetaElement>('meta[name="theme-color"]');
 
@@ -269,7 +257,6 @@ const App = () => {
               </a>
 
               {/* Project Card Grid */}
-              {/* <div className="grid grid-cols-1 lg:grid-cols-3 gap-14"> */}
               <div className="grid grid-cols-1 lg:grid-cols-2 gap-x-28 gap-y-28 max-w-7xl px-5 mx-auto overflow-x-clip">
                 {myProjects.map((project, idx) => (
                   <>

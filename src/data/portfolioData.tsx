@@ -47,16 +47,6 @@ export const myProjects: ProjectData[] = [
       </>
     )
   },
-  // { 
-  //   name: 'JDB Blood Pressure Tracker', 
-  //   icon: 'fa-solid fa-file-medical text-[#6366F1] font-bold drop-shadow-[0_0_15px_rgba(99,102,241,0.7)]', 
-  //   href: 'https://david-bp-health.netlify.app/', 
-  //   desc: (
-  //     <>
-  //       <p>A Blood Pressure monitoring app for a family member, can update the daily readings and see a week trend or monthly trend. Can export a CSV file for presentation to clinicians. Created using <strong className="text-[#6366F1]">Vite.js & TailwindCSS.</strong> This is hosted on <strong className="text-[#6366F1]">Netlify.</strong>  Simply enter your blood pressure at specified periods or more specifically.</p>
-  //     </>
-  //     )
-  // },
   { 
     name: 'Aegis Aether Cyber HUD', 
     icon: 'fa-brands fa-rust text-[#6366F1] font-bold drop-shadow-[0_0_15px_rgba(99,102,241,0.7)]', 
@@ -107,16 +97,16 @@ export const myProjects: ProjectData[] = [
       </>
       )
   },
-  // { 
-  //   name: 'e-Commerce API Basic', 
-  //   icon: 'fa-solid fa-shop text-[#6366F1] font-bold drop-shadow-[0_0_15px_rgba(99,102,241,0.7)]', 
-  //   href: 'https://e-commerce-api-basic.onrender.com/', 
-  //   desc: (
-  //     <>
-  //       <p>e-Commerce-API-Basic is a Static web app demonstrating an e-commerce site for my portfolio. Created using <strong className="text-[#6366F1] font-bold drop-shadow-[0_0_15px_rgba(99,102,241,0.7)]">Vite.js, React & TailwindCSS.</strong> This is hosted on <strong className="text-[#6366F1] font-bold drop-shadow-[0_0_15px_rgba(99,102,241,0.7)]">Render.</strong>  This is more an app to search for items, using a dummyjson API product data and also dummy data for the users / top sellers. With night / day settings.</p>
-  //     </>
-  //   )
-  // },
+  { 
+    name: 'e-Commerce API Basic', 
+    icon: 'fa-solid fa-shop text-[#6366F1] font-bold drop-shadow-[0_0_15px_rgba(99,102,241,0.7)]', 
+    href: 'https://e-commerce-api-basic.onrender.com/', 
+    desc: (
+      <>
+        <p>e-Commerce-API-Basic is a Static web app demonstrating an e-commerce site for my portfolio. Created using <strong className="text-[#6366F1] font-bold drop-shadow-[0_0_15px_rgba(99,102,241,0.7)]">Vite.js, React & TailwindCSS.</strong> This is hosted on <strong className="text-[#6366F1] font-bold drop-shadow-[0_0_15px_rgba(99,102,241,0.7)]">Render.</strong>  This is more an app to search for items, using a dummyjson API product data and also dummy data for the users / top sellers. With night / day settings.</p>
+      </>
+    )
+  },
   // { 
   //   name: 'My Awesome Portfolio', 
   //   icon: 'fa-brands fa-jedi-order text-[#6366F1] font-bold drop-shadow-[0_0_15px_rgba(99,102,241,0.7)]', 
@@ -166,7 +156,17 @@ export const myProjects: ProjectData[] = [
           <p>Butt Scratching has been around for centuries and permeates across all cultures. Created using <strong className="text-[#6366F1]">HTML5, CSS3 and Vanilla JS</strong> This highlights some of the benefits of not using frameworks or a compiler. Plain old JS.</p>
         </>
         )
-    },  
+    },
+    { 
+      name: 'JDB Blood Pressure Tracker', 
+      icon: 'fa-solid fa-file-medical text-[#6366F1] font-bold drop-shadow-[0_0_15px_rgba(99,102,241,0.7)]', 
+      href: 'https://david-bp-health.netlify.app/', 
+      desc: (
+        <>
+          <p>A Blood Pressure monitoring app for a family member, can update the daily readings and see a week trend or monthly trend. Can export a CSV file for presentation to clinicians. Created using <strong className="text-[#6366F1]">Vite.js & TailwindCSS.</strong> This is hosted on <strong className="text-[#6366F1]">Netlify.</strong>  Simply enter your blood pressure at specified periods or more specifically.</p>
+        </>
+        )
+    },
 ];
 
 export const techLogos = [

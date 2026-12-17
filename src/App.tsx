@@ -46,58 +46,54 @@ const App = () => {
         duration={400}
       >
         <div className={`min-h-screen text-white font-sans ${theme[currentOutlook].bg} ${theme[currentOutlook].text} ${theme[currentOutlook].selection}`}>
-          
-          {/* SEMI NAVBAR (QUICK LINKS) */}
           <nav className={`sticky top-0 z-50 backdrop-blur-md px-4 md:px-6 py-3 md:py-4 ${theme[currentOutlook].navBg}`}>
             <div className="max-w-6xl mx-auto flex items-center justify-between">
               <div className="font-mono font-semibold tracking-widest text-[11px] md:text-base text-cyan-400 animate-pulse">
                 DB_PORTFOLIO //
               </div>
+
               <div className="flex gap-2 md:gap-4">
-                <select id="sectionFinder"
-                  value={activeSelection}
+                <select id="sectionFinder" value={activeSelection}
                   onChange={((e) => {
                     const targetId = e.target.value;
                     setActiveSelection(targetId);
                     window.location.hash = `#${targetId}`;
                   })}
-                  className="flex md:hidden bg-slate-900/80 border border-slate-700 font-mono text-xs text-cyan-400 px-2 py-1.5 rounded-lg focus:outline-none focus:border-cyan-500 cursor-pointer"
+                  className={`block md:hidden border font-mono text-xs px-2 py-1.5 rounded-lg 
+                    focus:outline-none cursor-pointer transition-colors duration-200 
+                    ${theme[currentOutlook].navSelect}`}
                 >
-                  <option value="hero" className="bg-slate-950 text-cyan-400">System_Init</option>
-                  <option value="projects" className="bg-slate-950 text-cyan-400">Project_db</option>
-                  <option value="about" className="bg-slate-950 text-cyan-400">About_Log</option>
+                  <option value="hero">System_Init</option>
+                  <option value="projects">Project_db</option>
+                  <option value="about">About_Log</option>
                 </select>
+
                 {navLinks.map((link) => (
-                  <a key={link.label} href={link.target}
-                      onClick={() => setActiveSelection(link.target.replace('#', ''))}
-                        className={`hidden md:flex font-mono text-xs md:text-sm px-1.5 md:px-3 py-1.5 rounded transition-all duration-200 border 
-                          ${ activeSelection === link.target.replace('#', '')
-                            ? `${theme[currentOutlook].navTextActive}`
-                            : `${theme[currentOutlook].navTextInactive}`
-                          }`}
-                    
+                  <a key={link.label} href={link.target} onClick={() => setActiveSelection(link.target.replace('#', ''))}
+                    className={`hidden md:flex font-mono text-xs md:text-sm px-1.5 md:px-3 py-1.5 rounded transition-all duration-200 border 
+                      ${ activeSelection === link.target.replace('#', '')
+                        ? `${theme[currentOutlook].navTextActive}`
+                        : `${theme[currentOutlook].navTextInactive}`
+                      }`} 
                   >
                     {link.label}
                   </a>
                 ))}
+                
                 <div className="flex items-center gap-1">
-                  {/* MOBILE DROPDOWN: Visible only on small screens */}
-                  <select id="themeSelector"
-                    value={currentOutlook}
+                  <select id="themeSelector" value={currentOutlook}
                     onChange={(e) => setCurrentOutlook(e.target.value as Outlook)}
-                    className="block md:hidden bg-slate-900/80 border border-slate-700 font-mono text-xs text-cyan-400 px-2 py-1.5 rounded-lg focus:outline-none focus:border-cyan-500 cursor-pointer"
+                    className={`block md:hidden border font-mono text-xs px-2 py-1.5 rounded-lg focus:outline-none
+                      cursor-pointer transition-colors duration-200 ${theme[currentOutlook].navSelect}`}
                   >
-                    {/* Explicit options menu for mobile space */}
-                    <option value="TECH25" className="bg-slate-950 text-cyan-400">TECH25</option>
-                    <option value="WINTERSUN" className="bg-slate-950 text-cyan-400">WINTERSUN</option>
-                    <option value="OTHER" className="bg-slate-950 text-cyan-400">OTHER</option>
+                    <option value="TECH25">TECH25</option>
+                    <option value="WINTERSUN">WINTERSUN</option>
+                    <option value="OTHER">OTHER</option>
                   </select>
-                  {/* DESKTOP BUTTONS: Hidden on mobile, visible on md+ screens */}
+
                   <div className="hidden md:flex bg-slate-900/10 dark:bg-slate-800/40 p-1 rounded-lg border border-slate-200 dark:border-slate-800 gap-1">
                     {(['TECH25', 'WINTERSUN', 'OTHER'] as Outlook[]).map((mode) => (
-                      <button
-                        key={mode}
-                        onClick={() => setCurrentOutlook(mode)}
+                      <button key={mode} onClick={() => setCurrentOutlook(mode)}
                         className={`px-3 py-1 text-xs font-mono rounded transition-all cursor-pointer ${
                           currentOutlook === mode
                             ? 'bg-cyan-500 text-white shadow-sm font-semibold'
@@ -112,7 +108,7 @@ const App = () => {
               </div>
             </div>
           </nav>
-          {/* Added w-full to find side scroll thing */}
+
           <main className="flex flex-col flex-1 pb-4 mx-auto w-full max-w-7xl space-y-10">
 
             <section id="hero" className="relative w-full h-[60vh] min-h-[65vh] flex flex-col items-center justify-center text-center md:px-2.5 overflow-visible">
@@ -156,23 +152,18 @@ const App = () => {
               <div className="flex flex-col w-full md:px-2.5 text-center gap-4 sm:gap-6 md:gap-8 lg:gap-10">
                 <h2 className="font-semibold text-4xl sm:text-5xl md:text-6xl tracking-tight leading-tight grid grid-cols-1 md:grid-cols-[1fr_auto] lg:grid-cols-[1fr_225px] items-center gap-10 w-full">
                   <div className={`md:text-left md:whitespace-nowrap flex-1 ${theme[currentOutlook].text}`}>
-                    Hi!! I'm <span className="text-[#6366F1] font-bold drop-shadow-[0_0_15px_rgba(99,102,241,0.7)]">David</span> Battye 
-                    
+                    Hi!! I'm <span className="text-[#6366F1] font-bold drop-shadow-[0_0_15px_rgba(99,102,241,0.7)]">David</span> Battye
                     <br />
                     Full Stack <span className="text-[#A855F7] font-bold drop-shadow-[0_0_15px_rgba(168,85,247,0.7)]">Developer</span>
                   </div>
 
-                  {/* Icon floats right on medium+ screens instead of being trapped */}
                   <div style={{ width: '225px', height: '225px' }} className="flex justify-center items-center mx-auto relative">
                     <Suspense 
-                      fallback={
-                        <div 
-                          style={{ width: '225px', height: '225px' }} 
-                          className="rounded-full bg-slate-900/40 animate-pulse border border-cyan-500/20 flex items-center justify-center text-[10px] font-mono text-cyan-500/40 tracking-widest"
-                        >
-                          LOADING_SHADERS...
-                        </div>
-                      }
+                      fallback={<div style={{ width: '225px', height: '225px' }} 
+                        className="rounded-full bg-slate-900/40 animate-pulse border border-cyan-500/20 flex items-center justify-center text-[10px] font-mono text-cyan-500/40 tracking-widest"
+                      >
+                        LOADING_SHADERS...
+                      </div>}
                     >
                       <MetallicPaint
                         imageSrc={DevIcon}
@@ -201,17 +192,15 @@ const App = () => {
                   </div>
                 </h2>
 
-                {/* Paragraph text expands across the space */}
                 <p className={`text-base md:text-left sm:text-lg md:text-xl ${theme[currentOutlook].textTwo} max-w-3xl`}>
                   My <span className="text-cyan-400 font-medium">favourite tech</span> includes Javascript, Typescript, Vite, React, SvelteKit, TailWind, Node, Zustand, Tanstack, Express, Heroku, Netlify & Render. See the Logo loop below 
                 </p>
                 
-                {/* Button handles left alignment nicely */}
-                <a 
-                  href="https://www.linkedin.com/in/david-battye-9932665a/" 
-                  target="_blank"
-                  rel="noreferrer"
-                  className="mx-12.5 md:mx-auto text-base sm:text-lg md:text-xl relative overflow-hidden px-8 py-3.5 group rounded-full bg-white text-slate-950 font-semibold shadow-xl hover:shadow-none hover:scale-105 transition-transform duration-200 cursor-pointer"
+                <a href="https://www.linkedin.com/in/david-battye-9932665a/" 
+                  target="_blank" rel="noreferrer" className="mx-12.5 md:mx-auto 
+                    text-base sm:text-lg md:text-xl relative overflow-hidden px-8 py-3.5 
+                    group rounded-full bg-white text-slate-950 font-semibold shadow-xl 
+                    hover:shadow-none hover:scale-105 transition-transform duration-200 cursor-pointer"
                 >
                   <div className="absolute top-0 right-full w-full h-full bg-cyan-400 opacity-20 group-hover:translate-x-full duration-200" />
                   <h4 className="relative z-10 flex items-center gap-2">Get in touch &rarr;</h4>
@@ -257,16 +246,11 @@ const App = () => {
               </a>
 
               {/* Project Card Grid */}
-              <div className="grid grid-cols-1 lg:grid-cols-2 gap-x-28 gap-y-28 max-w-7xl px-5 mx-auto overflow-x-clip">
+              <article className="grid grid-cols-1 lg:grid-cols-2 gap-x-28 gap-y-28 max-w-7xl px-5 mx-auto overflow-x-clip">
                 {myProjects.map((project, idx) => (
                   <>
-                    <Suspense 
-                      fallback={
-                        <div className="w-full h-full bg-slate-900/10 animate-pulse rounded-xl border border-slate-900/40" />
-                      }
-                    >
-                      <ElectricBorder 
-                        key={idx}
+                    <Suspense fallback={ <div className="w-full h-full bg-slate-900/10 animate-pulse rounded-xl border border-slate-900/40" /> } >
+                      <ElectricBorder key={idx}
                         color={theme[currentOutlook].electricBorder}
                         chaos={0.12}
                       >
@@ -275,7 +259,7 @@ const App = () => {
                     </Suspense>
                   </>
                 ))}
-              </div>
+              </article>
 
               
             </section>

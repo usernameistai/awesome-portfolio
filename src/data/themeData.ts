@@ -10,6 +10,7 @@ export const theme = {
       navBg: "bg-slate-950/80 border-b border-slate-900",
       navTextActive: "bg-cyan-950/40 text-cyan-400 border-cyan-800/60 shadow-[0_0_15px_rgba(34,211,238,0.15)]",
       navTextInactive: "text-neutral-400 border-transparent hover:text-neutral-200 hover:bg-neutral-900/50",
+      navSelect: "bg-slate-950/90 border-slate-700 text-cyan-400",
       cardBg: "bg-slate-900/30 border-slate-900",
       accentText: "text-[#6366F1] font-bold drop-shadow-[0_0_15px_rgba(99,102,241,0.7)]",
       accentTextTwo: "text-[#A855F7] font-bold drop-shadow-[0_0_15px_rgba(168,85,247,0.7)]",
@@ -20,9 +21,11 @@ export const theme = {
       particleColor: "#5227FF",
       lineColor: "flex flex-col gap-2 text-center relative before:absolute before:top-0 before:left-0 before:w-2/3 before:h-1.5 before:bg-violet-700 after:absolute after:bottom-0 after:right-0 after:w-2/3 after:h-1.5 after:bg-violet-700 py-4 mb-10",
       shinyText: "#5227FF",
+      projectButtonOne: "bg-[linear-gradient(120deg,#a855f7,#38bdf8,#22d3ee,#a855f7)] shadow-[0_0_12px_rgba(56,189,248,0.2)] hover:shadow-[0_0_20px_rgba(168,85,247,0.4)]",
+      projectButtonTwo: "bg-slate-950/85 text-slate-100 group-hover:bg-slate-950/75 group-hover:text-white",
+      projectDesc: "text-neutral-300",
     },
     WINTERSUN: {
-      // Crisp ocean backdrop, dark navy text, tropical cyan/teal accents
       sparkColor: "#22D3EE",
       bg: "bg-slate-50 selection:bg-cyan-200",
       text: "text-slate-900/60",
@@ -31,6 +34,7 @@ export const theme = {
       navBg: "bg-white/80 border-b border-slate-200",
       navTextActive: "bg-cyan-50 text-cyan-600 border-cyan-200 shadow-[0_4px_12px_rgba(6,182,212,0.1)]",
       navTextInactive: "text-neutral-400 border-transparent hover:text-neutral-200 hover:bg-neutral-900/50",
+      navSelect: "bg-white/20 border-cyan-300/50 text-cyan-500",
       cardBg: "bg-white border-slate-200 shadow-sm",
       accentText: "text-cyan-600 font-bold", 
       accentTextTwo: "text-emerald-600 font-bold", 
@@ -41,6 +45,9 @@ export const theme = {
       particleColor: "#0ea5e9",
       lineColor: "flex flex-col gap-2 text-center relative before:absolute before:top-0 before:left-0 before:w-2/3 before:h-1.5 before:bg-[#5227FF] after:absolute after:bottom-0 after:right-0 after:w-2/3 after:h-1.5 after:bg-[#5227FF] py-4 mb-10",
       shinyText: "#7df9ff",
+      projectButtonOne: "bg-[linear-gradient(120deg,#06b6d4,#22d3ee,#10b981,#06b6d4)] shadow-[0_0_12px_rgba(6,182,212,0.2)] hover:shadow-[0_0_20px_rgba(16,185,129,0.4)]",
+      projectButtonTwo: "bg-white/85 text-slate-800 group-hover:bg-cyan-50/90 group-hover:text-cyan-950",
+      projectDesc: "text-neutral-500",
     },
     OTHER: {
       sparkColor: "#22D3EE",
@@ -51,6 +58,7 @@ export const theme = {
       navBg: "bg-zinc-800/50 border-b border-zinc-700",
       navTextActive: "text-white border-zinc-700",
       navTextInactive: "text-neutral-400 border-transparent hover:text-neutral-200 hover:bg-neutral-900/500",
+      navSelect: "bg-zinc-800 border-slate-300/50 text-cyan-400",
       cardBg: "bg-zinc-900/50 border-zinc-800",
       accentText: "text-amber-500 font-bold",
       accentTextTwo: "text-orange-500 font-bold",
@@ -61,6 +69,9 @@ export const theme = {
       particleColor: "#71717a",
       lineColor: "flex flex-col gap-2 text-center relative before:absolute before:top-0 before:left-0 before:w-2/3 before:h-1.5 before:bg-violet-700 after:absolute after:bottom-0 after:right-0 after:w-2/3 after:h-1.5 after:bg-violet-700 py-4 mb-10",
       shinyText: "#71717a",
+      projectButtonOne: "bg-[linear-gradient(120deg,#71717a,#ffffff,#a1a1aa,#71717a)] shadow-[0_0_12px_rgba(255,255,255,0.15)] hover:shadow-[0_0_20px_rgba(255,255,255,0.35)]",
+      projectButtonTwo: "bg-zinc-900/85 text-zinc-100 group-hover:bg-zinc-800/90 group-hover:text-white",
+      projectDesc: "text-neutral-200",
     },
 };
 

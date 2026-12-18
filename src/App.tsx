@@ -211,18 +211,17 @@ const App = () => {
             <section id="logoLoop" className="transform-gpu will-change-transform">
               <div className="w-full h-16 md:h-55 relative flex items-center justify-center">
                 <Suspense fallback={ <div className="w-full h-full bg-slate-900/10 animate-pulse rounded-xl border border-slate-900/40" /> }>
-                  {/* Basic horizontal loop */}
                   <LogoLoop
                     logos={techLogos}
-                    speed={55}
+                    speed={100}
                     direction="left"
                     logoHeight={80}
-                    gap={60}
-                    hoverSpeed={55}
-                    // scaleOnHover
-                    // ariaLabel="Technology partners"
+                    gap={110}
+                    hoverSpeed={100}
+                    fadeOutWidth={0.12}
+                    magnify={0.15}
+                    muted={0.75}
                   />
-
                 </Suspense>
               </div>
             </section>
